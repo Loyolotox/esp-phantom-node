@@ -1,0 +1,6 @@
+WIFI_ENABLED = False
+WIFI_SSID = "Your Wi-Fi name"
+WIFI_PASSWORD = "Your Wi-Fi password"
+
+LED_PIN = 2
+LED_BLINK_INTERVAL_MS = 500
